@@ -1,4 +1,4 @@
-SENSEI v24 (Agenda universitaria: PWA + Vercel + Supabase)
+SENSEI v26 (Agenda universitaria: PWA + Vercel + Supabase)
 
 CONTENIDO
 - index.html, sw.js, manifest.webmanifest, iconos: la app.
@@ -28,7 +28,7 @@ QUÉ INCLUYE LA APP
 - Botón "Instalar app".
 
 AL ACTUALIZAR
-Cambia el número de versión en sw.js (sensei-v23 -> sensei-v24) para que los móviles recojan los cambios.
+Cambia el número de versión en sw.js (sensei-v25 -> sensei-v26) para que los móviles recojan los cambios.
 
 LIMITACIONES CONOCIDAS
 - Cada archivo de Digi pesa como máximo unos 3 MB. Una nota de voz más larga se queda solo en el dispositivo.
@@ -48,6 +48,13 @@ BOT DE TELEGRAM (necesita Vercel)
 Avisos: horario del día (a la hora del aviso diario, no se envía en festivos), renovación de transporte (a su hora) y exámenes
 (el día del aviso semanal, los de los próximos 14 días; el resto de días, solo los de la última semana).
 La app prepara los mensajes de los próximos 21 días: ábrela al menos una vez cada tres semanas para que el bot no se quede sin datos.
+
+NOVEDADES v26
+- Cuenta > «Dónde se guardan tus datos»: elige entre Supabase (nube, sincroniza todos los dispositivos) o solo en el dispositivo. Se guarda por dispositivo; al volver a la nube se sincroniza y, si hay cambios distintos, la app pregunta cuáles conservar.
+
+NOVEDADES v25
+- Aviso diario totalmente configurable (toca «Aviso diario» en el inicio): días de la semana y hora distinta para cada día, horario de hoy o de mañana (aviso de víspera), cabecera con texto propio ({dia} {fecha} {cuando}), con/sin aula, unir horas seguidas, texto cuando no hay clase, avisar o no en festivos, exámenes/trabajos próximos, notas del día y texto final. Vista previa en vivo con selector de fecha.
+- api/bot.js: admite una hora distinta por día. Sube también este archivo y haz Redeploy.
 
 NOVEDADES v24
 - Calendario: un toque en un día muestra sus eventos, notas y audios en una barra bajo el calendario. Una pulsación larga abre una ventana pequeña para crear examen/trabajo, escribir notas, ajustar los días de aviso (⚙) y grabar audio.
