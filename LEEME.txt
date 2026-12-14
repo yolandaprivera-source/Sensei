@@ -1,4 +1,4 @@
-SENSEI v26 (Agenda universitaria: PWA + Vercel + Supabase)
+SENSEI v29 (Agenda universitaria: PWA + Vercel + Supabase)
 
 CONTENIDO
 - index.html, sw.js, manifest.webmanifest, iconos: la app.
@@ -28,7 +28,7 @@ QUÉ INCLUYE LA APP
 - Botón "Instalar app".
 
 AL ACTUALIZAR
-Cambia el número de versión en sw.js (sensei-v25 -> sensei-v26) para que los móviles recojan los cambios.
+Cambia el número de versión en sw.js (sensei-v27 -> sensei-v28) para que los móviles recojan los cambios.
 
 LIMITACIONES CONOCIDAS
 - Cada archivo de Digi pesa como máximo unos 3 MB. Una nota de voz más larga se queda solo en el dispositivo.
@@ -48,6 +48,14 @@ BOT DE TELEGRAM (necesita Vercel)
 Avisos: horario del día (a la hora del aviso diario, no se envía en festivos), renovación de transporte (a su hora) y exámenes
 (el día del aviso semanal, los de los próximos 14 días; el resto de días, solo los de la última semana).
 La app prepara los mensajes de los próximos 21 días: ábrela al menos una vez cada tres semanas para que el bot no se quede sin datos.
+
+NOVEDADES v28
+- Horario más grande (celdas más altas y letra algo mayor).
+- Nuevos colores de asignatura: rojo, marrón, verde, azul y gris.
+- En el calendario, el día seleccionado se marca en gris claro.
+
+NOVEDADES v27
+- Transporte > Ajustes > «Avisar cuando el saldo llegue a (€)»: la app calcula qué día de clase el saldo bajará de ese tope y el bot te avisa por Telegram esa mañana (a la hora de los avisos). La tarjeta muestra «⚠ Saldo bajo» cuando ya se ha alcanzado. Vacío = no avisar.
 
 NOVEDADES v26
 - Cuenta > «Dónde se guardan tus datos»: elige entre Supabase (nube, sincroniza todos los dispositivos) o solo en el dispositivo. Se guarda por dispositivo; al volver a la nube se sincroniza y, si hay cambios distintos, la app pregunta cuáles conservar.
