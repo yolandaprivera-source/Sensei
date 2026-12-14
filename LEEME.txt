@@ -1,4 +1,4 @@
-SENSEI v30 (Agenda universitaria: PWA + Vercel + Supabase)
+SENSEI v29 (Agenda universitaria: PWA + Vercel + Supabase)
 
 CONTENIDO
 - index.html, sw.js, manifest.webmanifest, iconos: la app.
